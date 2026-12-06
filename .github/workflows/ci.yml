@@ -1,15 +1,15 @@
-```yaml
-
 name: HTML Website CI
 
 on:
   push:
-    branches: [master]
+    branches:
+    - master
   pull_request:
-    branches: [master]
+    branches:
+    - master
 
 jobs:
-  check-html:
+  check_html:
     runs-on: ubuntu-latest
 
     steps:
@@ -23,6 +23,3 @@ jobs:
 
       - name: Display Success message
         run: echo "CI workflow completed successfully!"
-
-
-```
