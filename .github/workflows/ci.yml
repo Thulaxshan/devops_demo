@@ -1,25 +1,28 @@
 ```yaml
-name : HTML Website CI
+
+name: HTML Website CI
 
 on:
   push:
-    branches: [ master ]
+    branches: [master]
   pull_request:
-    branches: [ master ]
+    branches: [master]
 
-    jobs:
-      check-html:
-        runs-on: ubuntu-latest
-        steps:
-          - name: Checkout respository
-          uses: actions/checkout@v4
+jobs:
+  check-html:
+    runs-on: ubuntu-latest
 
-          - name: check HTML files
-            run: |
-              test -f index.html
-            echo "Success!index.html file exists"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-          - name: Display Success message
-            run: echo "CI workflow completed successfully!"
+      - name: Check HTML files
+        run: |
+          test -f index.html
+          echo "Success! index.html file exists"
+
+      - name: Display Success message
+        run: echo "CI workflow completed successfully!"
+
 
 ```
