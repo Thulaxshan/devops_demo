@@ -1,11 +1,11 @@
-'''yaml
+```yaml
 name : HTML Website CI
 
 on:
   push:
-    branches: [ main ]
+    branches: [ master ]
   pull_request:
-    branches: [ main ]
+    branches: [ master ]
 
     jobs:
       check-html:
@@ -22,4 +22,4 @@ on:
           - name: Display Success message
             run: echo "CI workflow completed successfully!"
 
-'''
+```
